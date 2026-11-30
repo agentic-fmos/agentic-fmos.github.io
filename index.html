@@ -406,7 +406,7 @@
           <h3 class="schedule__block">Morning</h3>
 
           <div class="sched">
-            <div class="sched__time">8:30 &ndash; 8:45</div>
+            <div class="sched__time">8:15 &ndash; 8:30</div>
             <div class="sched__body">
               <span class="sched__kind">Opening</span>
               <h4 class="sched__title">Opening Remarks</h4>
@@ -415,7 +415,7 @@
           </div>
 
           <div class="sched sched--keynote">
-            <div class="sched__time">8:45 &ndash; 9:30</div>
+            <div class="sched__time">8:30 &ndash; 9:15</div>
             <div class="sched__body">
               <span class="sched__kind sched__kind--keynote">Keynote</span>
               <h4 class="sched__title">Building a Software Stack by AI, for AI</h4>
@@ -425,6 +425,11 @@
                 <p>Over the past few years, the AI stack has grown dramatically more complex, driven by increasingly demanding workloads, heterogeneous hardware, the rapid introduction of new accelerators, and the need for cross-layer optimization to control rising costs. This pace of change makes it increasingly difficult, even infeasible, for systems developers to keep up. In this talk, I will argue that AI should help build and optimize the entire AI stack. I will outline key research directions and open challenges, including how to evaluate AI-generated systems, prevent reward hacking, and ensure their reliability and security.</p>
               </details>
             </div>
+          </div>
+
+          <div class="sched sched--break">
+            <div class="sched__time">9:15 &ndash; 9:30</div>
+            <div class="sched__body"><h4 class="sched__title">Morning Break</h4></div>
           </div>
 
           <div class="sched">
@@ -455,8 +460,23 @@
           </div>
 
           <div class="sched sched--break">
-            <div class="sched__time">10:30 &ndash; 11:00</div>
-            <div class="sched__body"><h4 class="sched__title">Morning Break</h4></div>
+            <div class="sched__time">10:30 &ndash; 10:45</div>
+            <div class="sched__body"><h4 class="sched__title">Break and Poster Setup</h4></div>
+          </div>
+
+          <div class="sched">
+            <div class="sched__time">10:45 &ndash; 11:00</div>
+            <div class="sched__body">
+              <span class="sched__kind">Invited Talk</span>
+              <span class="sched__kind sched__kind--virtual">Virtual</span>
+              <h4 class="sched__title">Evaluating the Pareto Frontier of Agent Memory</h4>
+              <p class="sched__speaker">Deshraj Yadav</p>
+              <details class="sched__abstract">
+                <summary>Abstract</summary>
+                <p>Agents increasingly depend on what they remember across months of work, but memory evaluation has stayed stuck in a question-answer format. A question is itself a retrieval cue: it tells the agent a fact is needed and often which one, so the evaluation begins only after the hardest step has already been done for the system. Real agents acting under an instruction get no such hint. Agent memory should instead be measured through the actions agents take, with two things reported alongside accuracy. Cost and latency, because memory is an optimization problem and a system can buy accuracy by re-reading everything with a frontier model at a price no deployment would pay. And per-test certification in both directions, solvable with the relevant history and unsolvable without it, because audits of widely used benchmarks have turned up wrong answer keys, mislabeled evidence, and judges that accept most deliberately incorrect answers.</p>
+                <p>Early results across built-in memory, dedicated memory plugins, and full context on an open source harness show two plugins reaching nearly identical accuracy while differing by about 70% in cost and close to 3x in latency, exactly the tradeoff that accuracy-only reporting hides.</p>
+              </details>
+            </div>
           </div>
 
           <div class="sched">
@@ -502,7 +522,7 @@
 
           <div class="special-session">
             <div class="sched sched--session-header">
-              <div class="sched__time">2:10 &ndash; 4:50</div>
+              <div class="sched__time">2:10 &ndash; 4:45</div>
               <div class="sched__body">
                 <span class="sched__kind sched__kind--session">Special Session</span>
                 <h4 class="sched__title">Co-designing ML &amp; Systems Foundations of AgenticOS: Current Reality &amp; the Way Forward</h4>
@@ -534,13 +554,8 @@
               <div class="sched__time">2:30 &ndash; 2:45</div>
               <div class="sched__body">
                 <span class="sched__kind">Mini Keynote 2</span>
-                <h4 class="sched__title">Evaluating the Pareto Frontier of Agent Memory</h4>
-                <p class="sched__speaker">Deshraj Yadav</p>
-                <details class="sched__abstract">
-                  <summary>Abstract</summary>
-                  <p>Agents increasingly depend on what they remember across months of work, but memory evaluation has stayed stuck in a question-answer format. A question is itself a retrieval cue: it tells the agent a fact is needed and often which one, so the evaluation begins only after the hardest step has already been done for the system. Real agents acting under an instruction get no such hint. Agent memory should instead be measured through the actions agents take, with two things reported alongside accuracy. Cost and latency, because memory is an optimization problem and a system can buy accuracy by re-reading everything with a frontier model at a price no deployment would pay. And per-test certification in both directions, solvable with the relevant history and unsolvable without it, because audits of widely used benchmarks have turned up wrong answer keys, mislabeled evidence, and judges that accept most deliberately incorrect answers.</p>
-                  <p>Early results across built-in memory, dedicated memory plugins, and full context on an open source harness show two plugins reaching nearly identical accuracy while differing by about 70% in cost and close to 3x in latency, exactly the tradeoff that accuracy-only reporting hides.</p>
-                </details>
+                <h4 class="sched__title">Enhancing the Efficiency of AI Models and Agents</h4>
+                <p class="sched__speaker">Manish Gupta</p>
               </div>
             </div>
 
@@ -562,15 +577,7 @@
               <div class="sched__time">3:30 &ndash; 3:45</div>
               <div class="sched__body">
                 <span class="sched__kind">Mini Keynote 4</span>
-                <h4 class="sched__title">Enhancing the Efficiency of AI Models and Agents</h4>
-                <p class="sched__speaker">Manish Gupta</p>
-              </div>
-            </div>
-
-            <div class="sched sched--session-item">
-              <div class="sched__time">3:45 &ndash; 4:00</div>
-              <div class="sched__body">
-                <span class="sched__kind">Mini Keynote 5</span>
+                <span class="sched__kind sched__kind--virtual">Virtual</span>
                 <h4 class="sched__title">From Tokens to Tasks: Efficient Execution of Agentic AI at Scale</h4>
                 <p class="sched__speaker">Mohamed Wahib</p>
                 <details class="sched__abstract">
@@ -581,7 +588,7 @@
             </div>
 
             <div class="sched sched--session-item sched--feature">
-              <div class="sched__time">4:00 &ndash; 4:50</div>
+              <div class="sched__time">3:45 &ndash; 4:45</div>
               <div class="sched__body">
                 <span class="sched__kind sched__kind--panel">Panel</span>
                 <h4 class="sched__title">Panel Discussion</h4>
