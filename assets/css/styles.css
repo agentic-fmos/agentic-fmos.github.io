@@ -727,6 +727,18 @@ a:hover { text-decoration: underline; }
   line-height: 1.7;
   max-width: 76ch;
 }
+.sched__papers {
+  margin: 10px 0 0;
+  padding-left: 22px;
+  max-width: 76ch;
+  display: grid;
+  gap: 10px;
+}
+.sched__papers li { color: var(--ink-soft); font-size: 0.93rem; line-height: 1.5; }
+.sched__papers li::marker { color: var(--brand); font-weight: 700; }
+.sched__paper-title { display: block; color: var(--ink); font-weight: 600; }
+.sched__paper-authors { display: block; font-size: 0.88rem; color: var(--ink-mute); margin-top: 2px; }
+.sched__papers-link { font-size: 0.88rem; }
 
 .sched--keynote { border-left: 4px solid #f97316; }
 .sched--break { background: var(--surface-alt); box-shadow: none; opacity: 0.85; padding-top: 12px; padding-bottom: 12px; }
@@ -988,7 +1000,7 @@ a:hover { text-decoration: underline; }
   .sched--session-item { margin-left: 6px; }
   .sched { grid-template-columns: 1fr; gap: 6px; }
   .schedule__tools { margin-top: -4px; }
-  .sched__abstract p { max-width: none; }
+  .sched__abstract p, .sched__papers { max-width: none; }
   .section { padding: 60px 0; }
   .hero { padding: 64px 0 72px; }
 }
