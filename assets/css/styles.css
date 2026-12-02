@@ -571,6 +571,8 @@ a:hover { text-decoration: underline; }
 }
 .speakers__group::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .speakers + .speakers__group { margin-top: 48px; }
+.acknowledgements__heading { margin-top: 48px; }
+.acknowledgements { grid-template-columns: repeat(auto-fill, minmax(260px, max-content)); }
 
 .tag {
   display: inline-block;
@@ -980,13 +982,6 @@ a:hover { text-decoration: underline; }
 }
 .sponsor a { display: block; }
 .sponsor img { display: block; height: 52px; width: auto; }
-.sponsors__thanks {
-  margin: 20px 0 0;
-  color: var(--ink-soft);
-  font-size: 0.95rem;
-  line-height: 1.6;
-}
-.sponsors__thanks strong { color: var(--ink); font-weight: 600; }
 
 /* ===================== FOOTER ===================== */
 .footer { background: var(--bg); color: #cbd5e1; padding: 54px 0 30px; }
