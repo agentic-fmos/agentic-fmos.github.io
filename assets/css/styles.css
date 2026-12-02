@@ -799,6 +799,14 @@ a:hover { text-decoration: underline; }
   margin-bottom: 8px;
 }
 .paper__badge--virtual { color: #0e7490; background: #cffafe; border-color: #a5f3fc; }
+.paper__title .paper__badge {
+  margin: 0 0 0 6px;
+  vertical-align: middle;
+  position: relative;
+  top: -2px;
+  white-space: nowrap;
+  font-family: var(--font-body);
+}
 .paper__title {
   margin: 0 0 4px;
   font-family: var(--font-head);
